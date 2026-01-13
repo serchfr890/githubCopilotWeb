@@ -1,59 +1,100 @@
-# DashboardProyecto
+# Dashboard Proyecto
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.5.
+Dashboard desarrollado con **Angular 21**.
 
-## Development server
+## Descripción
 
-To start a local development server, run:
+Este proyecto es una aplicación de dashboard interactivo construida con Angular, que incluye componentes de gráficos para visualización de datos.
+
+## Requisitos Previos
+
+Antes de instalar las dependencias, asegúrate de tener instalado:
+
+- **Node.js** (versión 18 o superior): [https://nodejs.org/](https://nodejs.org/)
+- **npm** (incluido con Node.js)
+
+Verifica la instalación ejecutando:
+```bash
+node --version
+npm --version
+```
+
+## Instalación de Dependencias
+
+Para instalar todas las dependencias del proyecto, ejecuta:
+
+```bash
+npm install
+```
+
+Este comando descargará e instalará todos los paquetes necesarios especificados en `package.json`.
+
+## Ejecución del Proyecto
+
+### Servidor de Desarrollo
+
+Para iniciar el servidor de desarrollo, ejecuta:
+
+```bash
+npm start
+```
+
+o alternativamente:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Una vez que el servidor esté en ejecución, abre tu navegador y navega a:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+La aplicación se recargará automáticamente cuando realices cambios en los archivos de origen.
 
-```bash
-ng generate --help
+## Otros Scripts Disponibles
+
+- **Build para producción**: Compila el proyecto para producción:
+  ```bash
+  npm run build
+  ```
+
+- **Watch Mode**: Compila el proyecto en modo "watch" (desarrollo):
+  ```bash
+  npm run watch
+  ```
+
+- **Tests**: Ejecuta las pruebas unitarias:
+  ```bash
+  npm test
+  ```
+
+## Tecnologías Utilizadas
+
+- **Framework**: Angular 21
+- **Lenguaje**: TypeScript 5.9
+- **Gráficos**: Chart.js 4.5 y ng2-charts 8.0
+- **Styling**: CSS personalizado
+- **Testing**: Vitest
+
+## Estructura del Proyecto
+
+```
+src/
+├── app/                    # Componentes y configuración de la aplicación
+│   ├── app.ts             # Componente raíz
+│   ├── app.routes.ts      # Definición de rutas
+│   ├── app.config.ts      # Configuración de la aplicación
+│   ├── chart.ts           # Componente de gráficos
+│   ├── line-chart.ts      # Componente de gráfico de líneas
+│   └── grafico-de-barras.ts  # Componente de gráfico de barras
+├── api.ts                 # Configuración de la API
+├── main.ts                # Punto de entrada principal
+├── styles.css             # Estilos globales
+└── index.html             # Archivo HTML principal
 ```
 
-## Building
+## Contacto y Soporte
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Para más información sobre Angular, visita la [documentación oficial](https://angular.io/).
